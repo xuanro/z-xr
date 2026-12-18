@@ -23,7 +23,7 @@
 
 通用【logcat -d -b main,system -v brief -t 500 '*:I' -e 'id=0x(?:{lv=关键词})([^0-9a-fA-F]|$){lv=实时关键词}' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 5】通用
 
-原shell【logcat -d -b main,system -v brief -t 500 '*:I' -e 'id=0x(?:{lv=关键词分割})([^0-9a-fA-F]|$){lv=实时关键词}' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 50】原shell
+原shell【logcat -d -b main,system -v brief -t 500 '*:I' -e '{lv=关键词分割}' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 50】原shell
 -->
 </head>
 <body>
