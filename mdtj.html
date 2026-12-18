@@ -18,6 +18,13 @@
   })();
 </script>
 <!-- End Matomo Code -->
+<!--
+[统一]【logcat -d -b main,system -v brief -t 500 '*:I' -e 'id=0x(?:{lv=关键词分割}{lv=读取内温}{lv=读取外温}{lv=读取车内空气质量})([^0-9a-fA-F]|$){lv=实时关键词}{lv=关键词1}{lv=关键词2}' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 50】[统一]
+
+[通用]【logcat -d -b main,system -v brief -t 500 '*:I' -e 'id=0x(?:{lv=关键词})([^0-9a-fA-F]|$){lv=实时关键词}' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 50】[通用]
+
+[原shell]【logcat -d -b main,system -v brief -t 500 '*:I' -e 'id=0x(?:{lv=关键词分割})([^0-9a-fA-F]|$){lv=实时关键词}' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 50】[原shell]
+-->
 </head>
 <body>
 <p id="tip">XuanR控车Q群:737425584</p>
