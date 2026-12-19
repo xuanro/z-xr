@@ -19,7 +19,7 @@
 </script>
 <!-- End Matomo Code -->
 <!--
-统一【logcat -d -b main,system -v brief -t 1000 '*:I' -e 'DrivingInfo/Gear|id=0x(?:{lv=关键词分割}{lv=读取内温}{lv=读取外温}{lv=读取车内空气质量})([^0-9a-fA-F]|$){lv=关键词1}{lv=关键词2}' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 50】统一
+统一【logcat -d -b main,system -v brief -t 1000 '*:I' -e 'DrivingInfo/Gear|D_EP_LV_BATT_VOL|id=0x(?:{lv=关键词分割}{lv=读取内温}{lv=读取外温}{lv=读取车内空气质量})([^0-9a-fA-F]|$){lv=关键词1}' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 50】统一
 
 通用【logcat -d -b main,system -v brief -t 1000 '*:I' -e 'id=0x(?:{lv=关键词})([^0-9a-fA-F]|$){lv=实时关键词}' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 5】通用
 
