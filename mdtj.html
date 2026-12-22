@@ -19,6 +19,8 @@
 </script>
 <!-- End Matomo Code -->
 <!--
+大于【2880000】大小
+
 统一【logcat -d -b main,system -v brief -t 1000 '*:D' -e '{lv=实时关键词}{lv=关键词1}{lv=关键词2}|id=0x(?:{lv=关键词分割}{lv=读取内温}{lv=读取外温}{lv=读取车内空气质量})([^0-9a-fA-F]|$)' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 50】统一
 
 通用【logcat -d -b main,system -v brief -t 1000 '*:D' -e '{lv=关键词}([^0-9a-fA-F]|$){lv=实时关键词}' | awk '!/^(---------|$)|AccessibilitySceneManager|AsrController|MegaMars/ && !seen[$0]++' | tail -n 5】通用
